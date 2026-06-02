@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personalized-learning-ml"
+version = "0.1.0"
+description = "Personalized learning preprocessing and model training pipeline"
+requires-python = ">=3.12"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+  "personalized_learning_preprocessing*",
+  "personalized_learning_modeling*",
+]
